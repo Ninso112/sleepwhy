@@ -1,5 +1,8 @@
 # sleepwhy
 
+> [!IMPORTANT]
+> **This project is archived and no longer maintained.** Its successor is [RustWhy](https://github.com/Ninso112/rustwhy), which combines this and other diagnostic tools in a single binary. Use `rustwhy sleep` instead of `sleepwhy`.
+
 `sleepwhy` is a small Linux command-line tool that explains why your system does not suspend or stay asleep. It inspects common blockers (systemd inhibitors, devices, wake sources) and summarizes which components are preventing low-power states.
 
 ## Description
